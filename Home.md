@@ -1,0 +1,3 @@
+Welcome to the petclinic-cicd-exercise wiki!
+
+You'll probably want to check the Getting Started Guide if this is your first time here...
