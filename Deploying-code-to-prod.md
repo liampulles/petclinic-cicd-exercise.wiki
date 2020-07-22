@@ -1,1 +1,1 @@
-Only project administrators may deploy to production. Talk to your project administrator to organize this.
+Only project administrators may deploy to production. Talk to your project administrator (aka the Delivery Manager) to organize this.
