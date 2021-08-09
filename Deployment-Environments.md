@@ -1,5 +1,5 @@
 # Dev
-http://petclinic-dev-1456672143.us-east-2.elb.amazonaws.com/
+http://petclinic-cicd-exercise-2021-dev.eastus.azurecontainer.io/
 
 # Prod
-http://petclinic-prod-1757630043.us-east-2.elb.amazonaws.com/
+http://petclinic-cicd-exercise-2021-prod.eastus.azurecontainer.io/
